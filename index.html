@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Globe</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
+</head>
+<body>
+  <!--
+  <div id="controls">
+    <label>
+      <span>Globe</span>
+      <input id="opacitySlider" type="range" min="0" max="1" step="0.05" value="0.0" />
+    </label>
+  </div>
+  -->
+
+
+  <div class="container">
+    <div class="container_sidebar container_sidebar_l" id="sidebar_l">
+      <div class="container_sidebar_l_content" id="sidebar_l_content">
+        <p>The following map traces a number of apparently "Dutch" soils and bodies, investigating their actual spatial extent and questioning the limits of state-centric claims of them.</p>
+        <br>
+        <p>These include the <a id="narrative_pig_button" class="narrative_toggle narrative_pig_button narrative_pig_colour" data-layers="soy, pig_farms">pig</a>, the <a id="narrative_citizen_button" class="narrative_toggle narrative_citizen_colour" data-layers="">citizen</a>, the <a id="narrative_peat_button" class="narrative_toggle narrative_peat_colour" data-layers="Peat_Netherlands, Peat_World">peat</a>, and the <a id="narrative_soil_button" class="narrative_toggle narrative_soil_colour" data-layers="sediment, rivers">soil</a>.</p>
+        <br>
+        <p id="narrative_pig" class="narrative_hidden narrative_pig_colour">One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment.<br></p>
+        <br>
+        <p id="narrative_citizen" class="narrative_hidden narrative_citizen_colour">One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment.<br></p>
+        <br>
+        <p id="narrative_peat" class="narrative_hidden narrative_peat_colour">One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment.<br></p>
+        <br>
+        <p id="narrative_soil" class="narrative_hidden narrative_soil_colour">One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment.<br></p>
+        <br>
+        <p class="container_sidebar_content_expanded_b">You can click the on the name to explore the narrative and toggle the button in the layer panel to see its spatial extent.</p>
+      </div>
+      <div class="container_sidebar_strip" id="sidebar_l_strip">
+        <div id="layerToggles" class="container_sidebar_strip_toggles"></div>
+        <span class="container_sidebar_strip_title">+</span>
+        <div class="container_sidebar_strip_spacer">
+          <div id="controls">
+            <label>
+              <span></span>
+              <input id="opacitySlider" type="range" min="0" max="1" step="0.05" value="0.0"/>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container_globe" id="globe"></div>
+    <div class="container_sidebar container_sidebar_r" id="sidebar_r">
+      <div class="container_sidebar_strip container_sidebar_r_strip" id="sidebar_r_strip">+</div>
+      <div class="container_sidebar_r_content" id="sidebar_r_content">
+        <p><i>This Is Not the Netherlands</i> is a project on the XYZ ABC.</p>
+        <br>
+        <p>One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections. The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls. A collection of textile samples lay spread out on the table - Samsa was a travelling salesman - and above it there hung a picture that he had recently cut out of an illustrated magazine and housed in a nice, gilded frame. It showed a lady fitted out with a fur hat and fur boa who sat upright, raising a heavy fur muff that covered the whole of her lower arm towards the viewer. Gregor then turned to look out the window at the dull weather.</p>
+        <br>
+        <div class="container_sidebar_content_expanded_b">
+          <p>The project is initiated by Henk van Houtum,<br> in collaboration with Theodor Reinhardt and Joep Hermanussen.</p>
+          <br>
+          <p>The project is supported by the <br>Stimuleringsfonds Creative Industries Fund NL.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="layers.js"></script>
+  <script src="map.js"></script>
+  <script src="layout.js"></script>
+</body>
+</html>
