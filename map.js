@@ -16,7 +16,7 @@ const sphereMaterial = world.globeMaterial();
 sphereMaterial.color.set('#ffffff');
 sphereMaterial.transparent = true;
 sphereMaterial.opacity = 0;
-sphereMaterial.depthWrite = true;
+sphereMaterial.depthWrite = false;
 
 // 2b. Set initial camera position and entry transition speed
 world.pointOfView(
